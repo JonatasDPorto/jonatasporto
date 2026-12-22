@@ -1,815 +1,815 @@
 {
-  "lastUpdated": "2026-12-21T02:53:26.270Z",
+  "lastUpdated": "2026-12-22T04:37:46.734Z",
   "packages": {
     "flux_borders": {
       "name": "flux_borders",
       "version": "0.0.2",
       "points": 140,
       "likes": 3,
-      "totalDownloads": 367,
+      "totalDownloads": 369,
       "downloadData": [
         {
-          "date": "Dec 27",
+          "date": "Dec 28",
           "downloads": 3,
-          "fullDate": "2025-12-27T00:00:00.000Z"
+          "fullDate": "2025-12-28T00:00:00.000Z"
         },
         {
-          "date": "Jan 3",
-          "downloads": 5,
-          "fullDate": "2026-01-03T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 10",
-          "downloads": 5,
-          "fullDate": "2026-01-10T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 17",
-          "downloads": 3,
-          "fullDate": "2026-01-17T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 24",
-          "downloads": 8,
-          "fullDate": "2026-01-24T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 31",
+          "date": "Jan 4",
           "downloads": 4,
-          "fullDate": "2026-01-31T00:00:00.000Z"
+          "fullDate": "2026-01-04T00:00:00.000Z"
         },
         {
-          "date": "Feb 7",
-          "downloads": 4,
-          "fullDate": "2026-02-07T00:00:00.000Z"
+          "date": "Jan 11",
+          "downloads": 5,
+          "fullDate": "2026-01-11T00:00:00.000Z"
         },
         {
-          "date": "Feb 14",
-          "downloads": 8,
-          "fullDate": "2026-02-14T00:00:00.000Z"
-        },
-        {
-          "date": "Feb 21",
+          "date": "Jan 18",
           "downloads": 7,
-          "fullDate": "2026-02-21T00:00:00.000Z"
+          "fullDate": "2026-01-18T00:00:00.000Z"
         },
         {
-          "date": "Feb 28",
-          "downloads": 8,
-          "fullDate": "2026-02-28T00:00:00.000Z"
+          "date": "Jan 25",
+          "downloads": 6,
+          "fullDate": "2026-01-25T00:00:00.000Z"
         },
         {
-          "date": "Mar 7",
-          "downloads": 2,
-          "fullDate": "2026-03-07T00:00:00.000Z"
-        },
-        {
-          "date": "Mar 14",
-          "downloads": 9,
-          "fullDate": "2026-03-14T00:00:00.000Z"
-        },
-        {
-          "date": "Mar 21",
+          "date": "Feb 1",
           "downloads": 3,
-          "fullDate": "2026-03-21T00:00:00.000Z"
+          "fullDate": "2026-02-01T00:00:00.000Z"
         },
         {
-          "date": "Mar 28",
+          "date": "Feb 8",
+          "downloads": 4,
+          "fullDate": "2026-02-08T00:00:00.000Z"
+        },
+        {
+          "date": "Feb 15",
+          "downloads": 7,
+          "fullDate": "2026-02-15T00:00:00.000Z"
+        },
+        {
+          "date": "Feb 22",
+          "downloads": 7,
+          "fullDate": "2026-02-22T00:00:00.000Z"
+        },
+        {
+          "date": "Mar 1",
+          "downloads": 8,
+          "fullDate": "2026-03-01T00:00:00.000Z"
+        },
+        {
+          "date": "Mar 8",
+          "downloads": 2,
+          "fullDate": "2026-03-08T00:00:00.000Z"
+        },
+        {
+          "date": "Mar 15",
+          "downloads": 9,
+          "fullDate": "2026-03-15T00:00:00.000Z"
+        },
+        {
+          "date": "Mar 22",
+          "downloads": 3,
+          "fullDate": "2026-03-22T00:00:00.000Z"
+        },
+        {
+          "date": "Mar 29",
           "downloads": 13,
-          "fullDate": "2026-03-28T00:00:00.000Z"
+          "fullDate": "2026-03-29T00:00:00.000Z"
         },
         {
-          "date": "Apr 4",
-          "downloads": 8,
-          "fullDate": "2026-04-04T00:00:00.000Z"
+          "date": "Apr 5",
+          "downloads": 7,
+          "fullDate": "2026-04-05T00:00:00.000Z"
         },
         {
-          "date": "Apr 11",
+          "date": "Apr 12",
           "downloads": 3,
-          "fullDate": "2026-04-11T00:00:00.000Z"
+          "fullDate": "2026-04-12T00:00:00.000Z"
         },
         {
-          "date": "Apr 18",
-          "downloads": 2,
-          "fullDate": "2026-04-18T00:00:00.000Z"
+          "date": "Apr 19",
+          "downloads": 3,
+          "fullDate": "2026-04-19T00:00:00.000Z"
         },
         {
-          "date": "Apr 25",
+          "date": "Apr 26",
           "downloads": 8,
-          "fullDate": "2026-04-25T00:00:00.000Z"
+          "fullDate": "2026-04-26T00:00:00.000Z"
         },
         {
-          "date": "May 2",
+          "date": "May 3",
           "downloads": 5,
-          "fullDate": "2026-05-02T00:00:00.000Z"
+          "fullDate": "2026-05-03T00:00:00.000Z"
         },
         {
-          "date": "May 9",
+          "date": "May 10",
           "downloads": 4,
-          "fullDate": "2026-05-09T00:00:00.000Z"
+          "fullDate": "2026-05-10T00:00:00.000Z"
         },
         {
-          "date": "May 16",
-          "downloads": 9,
-          "fullDate": "2026-05-16T00:00:00.000Z"
-        },
-        {
-          "date": "May 23",
-          "downloads": 9,
-          "fullDate": "2026-05-23T00:00:00.000Z"
-        },
-        {
-          "date": "May 30",
-          "downloads": 2,
-          "fullDate": "2026-05-30T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 6",
-          "downloads": 4,
-          "fullDate": "2026-06-06T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 13",
-          "downloads": 2,
-          "fullDate": "2026-06-13T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 20",
-          "downloads": 12,
-          "fullDate": "2026-06-20T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 27",
-          "downloads": 7,
-          "fullDate": "2026-06-27T00:00:00.000Z"
-        },
-        {
-          "date": "Jul 4",
-          "downloads": 7,
-          "fullDate": "2026-07-04T00:00:00.000Z"
-        },
-        {
-          "date": "Jul 11",
-          "downloads": 5,
-          "fullDate": "2026-07-11T00:00:00.000Z"
-        },
-        {
-          "date": "Jul 18",
+          "date": "May 17",
           "downloads": 10,
-          "fullDate": "2026-07-18T00:00:00.000Z"
+          "fullDate": "2026-05-17T00:00:00.000Z"
         },
         {
-          "date": "Jul 25",
+          "date": "May 24",
+          "downloads": 8,
+          "fullDate": "2026-05-24T00:00:00.000Z"
+        },
+        {
+          "date": "May 31",
+          "downloads": 2,
+          "fullDate": "2026-05-31T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 7",
+          "downloads": 4,
+          "fullDate": "2026-06-07T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 14",
+          "downloads": 2,
+          "fullDate": "2026-06-14T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 21",
+          "downloads": 12,
+          "fullDate": "2026-06-21T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 28",
+          "downloads": 8,
+          "fullDate": "2026-06-28T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 5",
           "downloads": 7,
-          "fullDate": "2026-07-25T00:00:00.000Z"
+          "fullDate": "2026-07-05T00:00:00.000Z"
         },
         {
-          "date": "Aug 1",
+          "date": "Jul 12",
+          "downloads": 5,
+          "fullDate": "2026-07-12T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 19",
+          "downloads": 10,
+          "fullDate": "2026-07-19T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 26",
+          "downloads": 7,
+          "fullDate": "2026-07-26T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 2",
           "downloads": 6,
-          "fullDate": "2026-08-01T00:00:00.000Z"
+          "fullDate": "2026-08-02T00:00:00.000Z"
         },
         {
-          "date": "Aug 8",
+          "date": "Aug 9",
           "downloads": 21,
-          "fullDate": "2026-08-08T00:00:00.000Z"
+          "fullDate": "2026-08-09T00:00:00.000Z"
         },
         {
-          "date": "Aug 15",
+          "date": "Aug 16",
           "downloads": 5,
-          "fullDate": "2026-08-15T00:00:00.000Z"
+          "fullDate": "2026-08-16T00:00:00.000Z"
         },
         {
-          "date": "Aug 22",
+          "date": "Aug 23",
+          "downloads": 8,
+          "fullDate": "2026-08-23T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 30",
+          "downloads": 4,
+          "fullDate": "2026-08-30T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 6",
+          "downloads": 8,
+          "fullDate": "2026-09-06T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 13",
+          "downloads": 7,
+          "fullDate": "2026-09-13T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 20",
+          "downloads": 6,
+          "fullDate": "2026-09-20T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 27",
+          "downloads": 7,
+          "fullDate": "2026-09-27T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 4",
+          "downloads": 8,
+          "fullDate": "2026-10-04T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 11",
           "downloads": 5,
-          "fullDate": "2026-08-22T00:00:00.000Z"
+          "fullDate": "2026-10-11T00:00:00.000Z"
         },
         {
-          "date": "Aug 29",
-          "downloads": 6,
-          "fullDate": "2026-08-29T00:00:00.000Z"
+          "date": "Oct 18",
+          "downloads": 4,
+          "fullDate": "2026-10-18T00:00:00.000Z"
         },
         {
-          "date": "Sep 5",
-          "downloads": 8,
-          "fullDate": "2026-09-05T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 12",
-          "downloads": 7,
-          "fullDate": "2026-09-12T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 19",
-          "downloads": 6,
-          "fullDate": "2026-09-19T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 26",
-          "downloads": 7,
-          "fullDate": "2026-09-26T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 3",
-          "downloads": 8,
-          "fullDate": "2026-10-03T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 10",
-          "downloads": 7,
-          "fullDate": "2026-10-10T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 17",
-          "downloads": 3,
-          "fullDate": "2026-10-17T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 24",
+          "date": "Oct 25",
           "downloads": 9,
-          "fullDate": "2026-10-24T00:00:00.000Z"
+          "fullDate": "2026-10-25T00:00:00.000Z"
         },
         {
-          "date": "Oct 31",
+          "date": "Nov 1",
+          "downloads": 7,
+          "fullDate": "2026-11-01T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 8",
           "downloads": 5,
-          "fullDate": "2026-10-31T00:00:00.000Z"
+          "fullDate": "2026-11-08T00:00:00.000Z"
         },
         {
-          "date": "Nov 7",
-          "downloads": 6,
-          "fullDate": "2026-11-07T00:00:00.000Z"
+          "date": "Nov 15",
+          "downloads": 9,
+          "fullDate": "2026-11-15T00:00:00.000Z"
         },
         {
-          "date": "Nov 14",
-          "downloads": 8,
-          "fullDate": "2026-11-14T00:00:00.000Z"
+          "date": "Nov 22",
+          "downloads": 10,
+          "fullDate": "2026-11-22T00:00:00.000Z"
         },
         {
-          "date": "Nov 21",
-          "downloads": 8,
-          "fullDate": "2026-11-21T00:00:00.000Z"
+          "date": "Nov 29",
+          "downloads": 10,
+          "fullDate": "2026-11-29T00:00:00.000Z"
         },
         {
-          "date": "Nov 28",
-          "downloads": 12,
-          "fullDate": "2026-11-28T00:00:00.000Z"
+          "date": "Dec 6",
+          "downloads": 19,
+          "fullDate": "2026-12-06T00:00:00.000Z"
         },
         {
-          "date": "Dec 5",
-          "downloads": 17,
-          "fullDate": "2026-12-05T00:00:00.000Z"
+          "date": "Dec 13",
+          "downloads": 11,
+          "fullDate": "2026-12-13T00:00:00.000Z"
         },
         {
-          "date": "Dec 12",
-          "downloads": 15,
-          "fullDate": "2026-12-12T00:00:00.000Z"
-        },
-        {
-          "date": "Dec 19",
-          "downloads": 12,
-          "fullDate": "2026-12-19T00:00:00.000Z"
+          "date": "Dec 20",
+          "downloads": 14,
+          "fullDate": "2026-12-20T00:00:00.000Z"
         }
       ],
-      "lastUpdated": "2026-12-21T02:53:22.880Z"
+      "lastUpdated": "2026-12-22T04:37:43.132Z"
     },
     "clean_dart_generate": {
       "name": "clean_dart_generate",
       "version": "1.0.13",
       "points": 140,
       "likes": 0,
-      "totalDownloads": 1164,
+      "totalDownloads": 1175,
       "downloadData": [
         {
-          "date": "Dec 26",
+          "date": "Dec 28",
           "downloads": 3,
-          "fullDate": "2025-12-26T00:00:00.000Z"
+          "fullDate": "2025-12-28T00:00:00.000Z"
         },
         {
-          "date": "Jan 2",
-          "downloads": 8,
-          "fullDate": "2026-01-02T00:00:00.000Z"
+          "date": "Jan 4",
+          "downloads": 7,
+          "fullDate": "2026-01-04T00:00:00.000Z"
         },
         {
-          "date": "Jan 9",
+          "date": "Jan 11",
           "downloads": 2,
-          "fullDate": "2026-01-09T00:00:00.000Z"
+          "fullDate": "2026-01-11T00:00:00.000Z"
         },
         {
-          "date": "Jan 16",
+          "date": "Jan 18",
           "downloads": 4,
-          "fullDate": "2026-01-16T00:00:00.000Z"
+          "fullDate": "2026-01-18T00:00:00.000Z"
         },
         {
-          "date": "Jan 23",
+          "date": "Jan 25",
           "downloads": 3,
-          "fullDate": "2026-01-23T00:00:00.000Z"
+          "fullDate": "2026-01-25T00:00:00.000Z"
         },
         {
-          "date": "Jan 30",
-          "downloads": 123,
-          "fullDate": "2026-01-30T00:00:00.000Z"
+          "date": "Feb 1",
+          "downloads": 126,
+          "fullDate": "2026-02-01T00:00:00.000Z"
         },
         {
-          "date": "Feb 6",
-          "downloads": 23,
-          "fullDate": "2026-02-06T00:00:00.000Z"
+          "date": "Feb 8",
+          "downloads": 21,
+          "fullDate": "2026-02-08T00:00:00.000Z"
         },
         {
-          "date": "Feb 13",
-          "downloads": 31,
-          "fullDate": "2026-02-13T00:00:00.000Z"
+          "date": "Feb 15",
+          "downloads": 30,
+          "fullDate": "2026-02-15T00:00:00.000Z"
         },
         {
-          "date": "Feb 20",
-          "downloads": 36,
-          "fullDate": "2026-02-20T00:00:00.000Z"
+          "date": "Feb 22",
+          "downloads": 40,
+          "fullDate": "2026-02-22T00:00:00.000Z"
         },
         {
-          "date": "Feb 27",
-          "downloads": 49,
-          "fullDate": "2026-02-27T00:00:00.000Z"
+          "date": "Mar 1",
+          "downloads": 45,
+          "fullDate": "2026-03-01T00:00:00.000Z"
         },
         {
-          "date": "Mar 6",
+          "date": "Mar 8",
           "downloads": 12,
-          "fullDate": "2026-03-06T00:00:00.000Z"
+          "fullDate": "2026-03-08T00:00:00.000Z"
         },
         {
-          "date": "Mar 13",
+          "date": "Mar 15",
           "downloads": 17,
-          "fullDate": "2026-03-13T00:00:00.000Z"
+          "fullDate": "2026-03-15T00:00:00.000Z"
         },
         {
-          "date": "Mar 20",
-          "downloads": 6,
-          "fullDate": "2026-03-20T00:00:00.000Z"
-        },
-        {
-          "date": "Mar 27",
-          "downloads": 33,
-          "fullDate": "2026-03-27T00:00:00.000Z"
-        },
-        {
-          "date": "Apr 3",
-          "downloads": 5,
-          "fullDate": "2026-04-03T00:00:00.000Z"
-        },
-        {
-          "date": "Apr 10",
-          "downloads": 19,
-          "fullDate": "2026-04-10T00:00:00.000Z"
-        },
-        {
-          "date": "Apr 17",
-          "downloads": 26,
-          "fullDate": "2026-04-17T00:00:00.000Z"
-        },
-        {
-          "date": "Apr 24",
+          "date": "Mar 22",
           "downloads": 20,
-          "fullDate": "2026-04-24T00:00:00.000Z"
+          "fullDate": "2026-03-22T00:00:00.000Z"
         },
         {
-          "date": "May 1",
-          "downloads": 4,
-          "fullDate": "2026-05-01T00:00:00.000Z"
-        },
-        {
-          "date": "May 8",
-          "downloads": 5,
-          "fullDate": "2026-05-08T00:00:00.000Z"
-        },
-        {
-          "date": "May 15",
-          "downloads": 31,
-          "fullDate": "2026-05-15T00:00:00.000Z"
-        },
-        {
-          "date": "May 22",
-          "downloads": 25,
-          "fullDate": "2026-05-22T00:00:00.000Z"
-        },
-        {
-          "date": "May 29",
-          "downloads": 16,
-          "fullDate": "2026-05-29T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 5",
-          "downloads": 17,
-          "fullDate": "2026-06-05T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 12",
-          "downloads": 3,
-          "fullDate": "2026-06-12T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 19",
-          "downloads": 17,
-          "fullDate": "2026-06-19T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 26",
+          "date": "Mar 29",
           "downloads": 19,
-          "fullDate": "2026-06-26T00:00:00.000Z"
+          "fullDate": "2026-03-29T00:00:00.000Z"
         },
         {
-          "date": "Jul 3",
-          "downloads": 10,
-          "fullDate": "2026-07-03T00:00:00.000Z"
-        },
-        {
-          "date": "Jul 10",
+          "date": "Apr 5",
           "downloads": 4,
-          "fullDate": "2026-07-10T00:00:00.000Z"
+          "fullDate": "2026-04-05T00:00:00.000Z"
         },
         {
-          "date": "Jul 17",
-          "downloads": 44,
-          "fullDate": "2026-07-17T00:00:00.000Z"
+          "date": "Apr 12",
+          "downloads": 19,
+          "fullDate": "2026-04-12T00:00:00.000Z"
         },
         {
-          "date": "Jul 24",
-          "downloads": 17,
-          "fullDate": "2026-07-24T00:00:00.000Z"
+          "date": "Apr 19",
+          "downloads": 28,
+          "fullDate": "2026-04-19T00:00:00.000Z"
         },
         {
-          "date": "Jul 31",
+          "date": "Apr 26",
+          "downloads": 20,
+          "fullDate": "2026-04-26T00:00:00.000Z"
+        },
+        {
+          "date": "May 3",
+          "downloads": 3,
+          "fullDate": "2026-05-03T00:00:00.000Z"
+        },
+        {
+          "date": "May 10",
           "downloads": 33,
-          "fullDate": "2026-07-31T00:00:00.000Z"
+          "fullDate": "2026-05-10T00:00:00.000Z"
         },
         {
-          "date": "Aug 7",
-          "downloads": 18,
-          "fullDate": "2026-08-07T00:00:00.000Z"
-        },
-        {
-          "date": "Aug 14",
-          "downloads": 4,
-          "fullDate": "2026-08-14T00:00:00.000Z"
-        },
-        {
-          "date": "Aug 21",
-          "downloads": 4,
-          "fullDate": "2026-08-21T00:00:00.000Z"
-        },
-        {
-          "date": "Aug 28",
-          "downloads": 18,
-          "fullDate": "2026-08-28T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 4",
-          "downloads": 8,
-          "fullDate": "2026-09-04T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 11",
+          "date": "May 17",
           "downloads": 10,
-          "fullDate": "2026-09-11T00:00:00.000Z"
+          "fullDate": "2026-05-17T00:00:00.000Z"
         },
         {
-          "date": "Sep 18",
-          "downloads": 7,
-          "fullDate": "2026-09-18T00:00:00.000Z"
+          "date": "May 24",
+          "downloads": 32,
+          "fullDate": "2026-05-24T00:00:00.000Z"
         },
         {
-          "date": "Sep 25",
-          "downloads": 34,
-          "fullDate": "2026-09-25T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 2",
-          "downloads": 10,
-          "fullDate": "2026-10-02T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 9",
-          "downloads": 7,
-          "fullDate": "2026-10-09T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 16",
-          "downloads": 6,
-          "fullDate": "2026-10-16T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 23",
-          "downloads": 27,
-          "fullDate": "2026-10-23T00:00:00.000Z"
-        },
-        {
-          "date": "Oct 30",
-          "downloads": 17,
-          "fullDate": "2026-10-30T00:00:00.000Z"
-        },
-        {
-          "date": "Nov 6",
-          "downloads": 18,
-          "fullDate": "2026-11-06T00:00:00.000Z"
-        },
-        {
-          "date": "Nov 13",
+          "date": "May 31",
           "downloads": 15,
-          "fullDate": "2026-11-13T00:00:00.000Z"
+          "fullDate": "2026-05-31T00:00:00.000Z"
         },
         {
-          "date": "Nov 20",
+          "date": "Jun 7",
+          "downloads": 4,
+          "fullDate": "2026-06-07T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 14",
+          "downloads": 4,
+          "fullDate": "2026-06-14T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 21",
+          "downloads": 17,
+          "fullDate": "2026-06-21T00:00:00.000Z"
+        },
+        {
+          "date": "Jun 28",
+          "downloads": 20,
+          "fullDate": "2026-06-28T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 5",
           "downloads": 9,
-          "fullDate": "2026-11-20T00:00:00.000Z"
+          "fullDate": "2026-07-05T00:00:00.000Z"
         },
         {
-          "date": "Nov 27",
-          "downloads": 23,
-          "fullDate": "2026-11-27T00:00:00.000Z"
+          "date": "Jul 12",
+          "downloads": 4,
+          "fullDate": "2026-07-12T00:00:00.000Z"
         },
         {
-          "date": "Dec 4",
-          "downloads": 47,
-          "fullDate": "2026-12-04T00:00:00.000Z"
+          "date": "Jul 19",
+          "downloads": 44,
+          "fullDate": "2026-07-19T00:00:00.000Z"
         },
         {
-          "date": "Dec 11",
-          "downloads": 146,
-          "fullDate": "2026-12-11T00:00:00.000Z"
+          "date": "Jul 26",
+          "downloads": 17,
+          "fullDate": "2026-07-26T00:00:00.000Z"
         },
         {
-          "date": "Dec 18",
-          "downloads": 71,
-          "fullDate": "2026-12-18T00:00:00.000Z"
+          "date": "Aug 2",
+          "downloads": 33,
+          "fullDate": "2026-08-02T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 9",
+          "downloads": 18,
+          "fullDate": "2026-08-09T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 16",
+          "downloads": 4,
+          "fullDate": "2026-08-16T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 23",
+          "downloads": 19,
+          "fullDate": "2026-08-23T00:00:00.000Z"
+        },
+        {
+          "date": "Aug 30",
+          "downloads": 4,
+          "fullDate": "2026-08-30T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 6",
+          "downloads": 9,
+          "fullDate": "2026-09-06T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 13",
+          "downloads": 10,
+          "fullDate": "2026-09-13T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 20",
+          "downloads": 6,
+          "fullDate": "2026-09-20T00:00:00.000Z"
+        },
+        {
+          "date": "Sep 27",
+          "downloads": 35,
+          "fullDate": "2026-09-27T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 4",
+          "downloads": 9,
+          "fullDate": "2026-10-04T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 11",
+          "downloads": 7,
+          "fullDate": "2026-10-11T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 18",
+          "downloads": 5,
+          "fullDate": "2026-10-18T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 25",
+          "downloads": 33,
+          "fullDate": "2026-10-25T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 1",
+          "downloads": 22,
+          "fullDate": "2026-11-01T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 8",
+          "downloads": 11,
+          "fullDate": "2026-11-08T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 15",
+          "downloads": 14,
+          "fullDate": "2026-11-15T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 22",
+          "downloads": 12,
+          "fullDate": "2026-11-22T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 29",
+          "downloads": 20,
+          "fullDate": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 6",
+          "downloads": 80,
+          "fullDate": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 13",
+          "downloads": 125,
+          "fullDate": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 20",
+          "downloads": 67,
+          "fullDate": "2026-12-20T00:00:00.000Z"
         }
       ],
-      "lastUpdated": "2026-12-21T02:53:24.072Z"
+      "lastUpdated": "2026-12-22T04:37:44.409Z"
     },
     "image_slider_button": {
       "name": "image_slider_button",
       "version": "3.1.1",
       "points": 140,
       "likes": 5,
-      "totalDownloads": 747,
+      "totalDownloads": 755,
       "downloadData": [
         {
-          "date": "Dec 26",
+          "date": "Dec 28",
           "downloads": 3,
-          "fullDate": "2025-12-26T00:00:00.000Z"
+          "fullDate": "2025-12-28T00:00:00.000Z"
         },
         {
-          "date": "Jan 2",
-          "downloads": 6,
-          "fullDate": "2026-01-02T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 9",
-          "downloads": 3,
-          "fullDate": "2026-01-09T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 16",
-          "downloads": 3,
-          "fullDate": "2026-01-16T00:00:00.000Z"
-        },
-        {
-          "date": "Jan 23",
+          "date": "Jan 4",
           "downloads": 5,
-          "fullDate": "2026-01-23T00:00:00.000Z"
+          "fullDate": "2026-01-04T00:00:00.000Z"
         },
         {
-          "date": "Jan 30",
-          "downloads": 91,
-          "fullDate": "2026-01-30T00:00:00.000Z"
+          "date": "Jan 11",
+          "downloads": 3,
+          "fullDate": "2026-01-11T00:00:00.000Z"
         },
         {
-          "date": "Feb 6",
-          "downloads": 89,
-          "fullDate": "2026-02-06T00:00:00.000Z"
+          "date": "Jan 18",
+          "downloads": 4,
+          "fullDate": "2026-01-18T00:00:00.000Z"
         },
         {
-          "date": "Feb 13",
-          "downloads": 23,
-          "fullDate": "2026-02-13T00:00:00.000Z"
+          "date": "Jan 25",
+          "downloads": 4,
+          "fullDate": "2026-01-25T00:00:00.000Z"
         },
         {
-          "date": "Feb 20",
+          "date": "Feb 1",
+          "downloads": 152,
+          "fullDate": "2026-02-01T00:00:00.000Z"
+        },
+        {
+          "date": "Feb 8",
+          "downloads": 29,
+          "fullDate": "2026-02-08T00:00:00.000Z"
+        },
+        {
+          "date": "Feb 15",
+          "downloads": 22,
+          "fullDate": "2026-02-15T00:00:00.000Z"
+        },
+        {
+          "date": "Feb 22",
           "downloads": 15,
-          "fullDate": "2026-02-20T00:00:00.000Z"
+          "fullDate": "2026-02-22T00:00:00.000Z"
         },
         {
-          "date": "Feb 27",
+          "date": "Mar 1",
           "downloads": 33,
-          "fullDate": "2026-02-27T00:00:00.000Z"
+          "fullDate": "2026-03-01T00:00:00.000Z"
         },
         {
-          "date": "Mar 6",
+          "date": "Mar 8",
           "downloads": 2,
-          "fullDate": "2026-03-06T00:00:00.000Z"
+          "fullDate": "2026-03-08T00:00:00.000Z"
         },
         {
-          "date": "Mar 13",
+          "date": "Mar 15",
           "downloads": 6,
-          "fullDate": "2026-03-13T00:00:00.000Z"
+          "fullDate": "2026-03-15T00:00:00.000Z"
         },
         {
-          "date": "Mar 20",
+          "date": "Mar 22",
           "downloads": 3,
-          "fullDate": "2026-03-20T00:00:00.000Z"
+          "fullDate": "2026-03-22T00:00:00.000Z"
         },
         {
-          "date": "Mar 27",
+          "date": "Mar 29",
           "downloads": 12,
-          "fullDate": "2026-03-27T00:00:00.000Z"
+          "fullDate": "2026-03-29T00:00:00.000Z"
         },
         {
-          "date": "Apr 3",
-          "downloads": 16,
-          "fullDate": "2026-04-03T00:00:00.000Z"
+          "date": "Apr 5",
+          "downloads": 15,
+          "fullDate": "2026-04-05T00:00:00.000Z"
         },
         {
-          "date": "Apr 10",
+          "date": "Apr 12",
           "downloads": 8,
-          "fullDate": "2026-04-10T00:00:00.000Z"
+          "fullDate": "2026-04-12T00:00:00.000Z"
         },
         {
-          "date": "Apr 17",
-          "downloads": 5,
-          "fullDate": "2026-04-17T00:00:00.000Z"
+          "date": "Apr 19",
+          "downloads": 6,
+          "fullDate": "2026-04-19T00:00:00.000Z"
         },
         {
-          "date": "Apr 24",
-          "downloads": 25,
-          "fullDate": "2026-04-24T00:00:00.000Z"
+          "date": "Apr 26",
+          "downloads": 24,
+          "fullDate": "2026-04-26T00:00:00.000Z"
         },
         {
-          "date": "May 1",
-          "downloads": 2,
-          "fullDate": "2026-05-01T00:00:00.000Z"
+          "date": "May 3",
+          "downloads": 4,
+          "fullDate": "2026-05-03T00:00:00.000Z"
         },
         {
-          "date": "May 8",
+          "date": "May 10",
           "downloads": 7,
-          "fullDate": "2026-05-08T00:00:00.000Z"
+          "fullDate": "2026-05-10T00:00:00.000Z"
         },
         {
-          "date": "May 15",
-          "downloads": 6,
-          "fullDate": "2026-05-15T00:00:00.000Z"
+          "date": "May 17",
+          "downloads": 8,
+          "fullDate": "2026-05-17T00:00:00.000Z"
         },
         {
-          "date": "May 22",
-          "downloads": 12,
-          "fullDate": "2026-05-22T00:00:00.000Z"
+          "date": "May 24",
+          "downloads": 19,
+          "fullDate": "2026-05-24T00:00:00.000Z"
         },
         {
-          "date": "May 29",
-          "downloads": 12,
-          "fullDate": "2026-05-29T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 5",
-          "downloads": 11,
-          "fullDate": "2026-06-05T00:00:00.000Z"
-        },
-        {
-          "date": "Jun 12",
+          "date": "May 31",
           "downloads": 2,
-          "fullDate": "2026-06-12T00:00:00.000Z"
+          "fullDate": "2026-05-31T00:00:00.000Z"
         },
         {
-          "date": "Jun 19",
-          "downloads": 11,
-          "fullDate": "2026-06-19T00:00:00.000Z"
+          "date": "Jun 7",
+          "downloads": 10,
+          "fullDate": "2026-06-07T00:00:00.000Z"
         },
         {
-          "date": "Jun 26",
-          "downloads": 13,
-          "fullDate": "2026-06-26T00:00:00.000Z"
-        },
-        {
-          "date": "Jul 3",
+          "date": "Jun 14",
           "downloads": 3,
-          "fullDate": "2026-07-03T00:00:00.000Z"
+          "fullDate": "2026-06-14T00:00:00.000Z"
         },
         {
-          "date": "Jul 10",
-          "downloads": 0,
-          "fullDate": "2026-07-10T00:00:00.000Z"
+          "date": "Jun 21",
+          "downloads": 10,
+          "fullDate": "2026-06-21T00:00:00.000Z"
         },
         {
-          "date": "Jul 17",
+          "date": "Jun 28",
           "downloads": 13,
-          "fullDate": "2026-07-17T00:00:00.000Z"
+          "fullDate": "2026-06-28T00:00:00.000Z"
         },
         {
-          "date": "Jul 24",
+          "date": "Jul 5",
+          "downloads": 2,
+          "fullDate": "2026-07-05T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 12",
+          "downloads": 0,
+          "fullDate": "2026-07-12T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 19",
+          "downloads": 13,
+          "fullDate": "2026-07-19T00:00:00.000Z"
+        },
+        {
+          "date": "Jul 26",
           "downloads": 16,
-          "fullDate": "2026-07-24T00:00:00.000Z"
+          "fullDate": "2026-07-26T00:00:00.000Z"
         },
         {
-          "date": "Jul 31",
+          "date": "Aug 2",
           "downloads": 13,
-          "fullDate": "2026-07-31T00:00:00.000Z"
+          "fullDate": "2026-08-02T00:00:00.000Z"
         },
         {
-          "date": "Aug 7",
+          "date": "Aug 9",
           "downloads": 14,
-          "fullDate": "2026-08-07T00:00:00.000Z"
+          "fullDate": "2026-08-09T00:00:00.000Z"
         },
         {
-          "date": "Aug 14",
+          "date": "Aug 16",
           "downloads": 0,
-          "fullDate": "2026-08-14T00:00:00.000Z"
+          "fullDate": "2026-08-16T00:00:00.000Z"
         },
         {
-          "date": "Aug 21",
-          "downloads": 0,
-          "fullDate": "2026-08-21T00:00:00.000Z"
-        },
-        {
-          "date": "Aug 28",
-          "downloads": 11,
-          "fullDate": "2026-08-28T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 4",
-          "downloads": 3,
-          "fullDate": "2026-09-04T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 11",
-          "downloads": 3,
-          "fullDate": "2026-09-11T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 18",
-          "downloads": 2,
-          "fullDate": "2026-09-18T00:00:00.000Z"
-        },
-        {
-          "date": "Sep 25",
+          "date": "Aug 23",
           "downloads": 10,
-          "fullDate": "2026-09-25T00:00:00.000Z"
+          "fullDate": "2026-08-23T00:00:00.000Z"
         },
         {
-          "date": "Oct 2",
+          "date": "Aug 30",
           "downloads": 2,
-          "fullDate": "2026-10-02T00:00:00.000Z"
+          "fullDate": "2026-08-30T00:00:00.000Z"
         },
         {
-          "date": "Oct 9",
-          "downloads": 3,
-          "fullDate": "2026-10-09T00:00:00.000Z"
+          "date": "Sep 6",
+          "downloads": 2,
+          "fullDate": "2026-09-06T00:00:00.000Z"
         },
         {
-          "date": "Oct 16",
-          "downloads": 3,
-          "fullDate": "2026-10-16T00:00:00.000Z"
+          "date": "Sep 13",
+          "downloads": 4,
+          "fullDate": "2026-09-13T00:00:00.000Z"
         },
         {
-          "date": "Oct 23",
-          "downloads": 11,
-          "fullDate": "2026-10-23T00:00:00.000Z"
+          "date": "Sep 20",
+          "downloads": 1,
+          "fullDate": "2026-09-20T00:00:00.000Z"
         },
         {
-          "date": "Oct 30",
-          "downloads": 6,
-          "fullDate": "2026-10-30T00:00:00.000Z"
+          "date": "Sep 27",
+          "downloads": 10,
+          "fullDate": "2026-09-27T00:00:00.000Z"
         },
         {
-          "date": "Nov 6",
-          "downloads": 14,
-          "fullDate": "2026-11-06T00:00:00.000Z"
+          "date": "Oct 4",
+          "downloads": 2,
+          "fullDate": "2026-10-04T00:00:00.000Z"
         },
         {
-          "date": "Nov 13",
+          "date": "Oct 11",
           "downloads": 5,
-          "fullDate": "2026-11-13T00:00:00.000Z"
+          "fullDate": "2026-10-11T00:00:00.000Z"
         },
         {
-          "date": "Nov 20",
+          "date": "Oct 18",
+          "downloads": 2,
+          "fullDate": "2026-10-18T00:00:00.000Z"
+        },
+        {
+          "date": "Oct 25",
           "downloads": 10,
-          "fullDate": "2026-11-20T00:00:00.000Z"
+          "fullDate": "2026-10-25T00:00:00.000Z"
         },
         {
-          "date": "Nov 27",
+          "date": "Nov 1",
+          "downloads": 8,
+          "fullDate": "2026-11-01T00:00:00.000Z"
+        },
+        {
+          "date": "Nov 8",
           "downloads": 14,
-          "fullDate": "2026-11-27T00:00:00.000Z"
+          "fullDate": "2026-11-08T00:00:00.000Z"
         },
         {
-          "date": "Dec 4",
-          "downloads": 18,
-          "fullDate": "2026-12-04T00:00:00.000Z"
+          "date": "Nov 15",
+          "downloads": 4,
+          "fullDate": "2026-11-15T00:00:00.000Z"
         },
         {
-          "date": "Dec 11",
-          "downloads": 100,
-          "fullDate": "2026-12-11T00:00:00.000Z"
+          "date": "Nov 22",
+          "downloads": 13,
+          "fullDate": "2026-11-22T00:00:00.000Z"
         },
         {
-          "date": "Dec 18",
+          "date": "Nov 29",
+          "downloads": 11,
+          "fullDate": "2026-11-29T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 6",
+          "downloads": 48,
+          "fullDate": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 13",
+          "downloads": 80,
+          "fullDate": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "date": "Dec 20",
           "downloads": 49,
-          "fullDate": "2026-12-18T00:00:00.000Z"
+          "fullDate": "2026-12-20T00:00:00.000Z"
         }
       ],
-      "lastUpdated": "2026-12-21T02:53:25.270Z"
+      "lastUpdated": "2026-12-22T04:37:45.734Z"
     }
   }
 }
